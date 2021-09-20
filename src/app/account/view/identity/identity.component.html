@@ -1,11 +1,12 @@
 <mat-tab-group mat-stretch-tabs *ngIf="uiState.activeAccount && identity">
     <mat-tab>
         <ng-template mat-tab-label>
-            <mat-icon class="example-tab-icon">person</mat-icon>
+            <mat-icon class="example-tab-icon">person</mat-icon>&nbsp;
+            <span>Identity</span>
         </ng-template>
 
         <div class="page">
-            <h2>Identity:</h2>
+            <!-- <h2>Identity:</h2> -->
             <h4>{{identity.id}}</h4>
 
             <p class="icon-indicator" *ngIf="!identity.published">
@@ -56,11 +57,12 @@
 
     <mat-tab>
         <ng-template mat-tab-label>
-            <mat-icon class="example-tab-icon">contact_mail</mat-icon>
+            <mat-icon class="example-tab-icon">contact_mail</mat-icon>&nbsp;
+            <span>Profile</span>
         </ng-template>
 
         <div class="page">
-            <h2>Profile:</h2>
+            <!-- <h2>Profile:</h2> -->
             <!-- <h4>{{identity.id}}</h4> -->
 
             <p class="icon-indicator" *ngIf="!identity.published">
@@ -127,9 +129,10 @@
         </div>
     </mat-tab>
 
-    <mat-tab>
+    <!-- <mat-tab>
         <ng-template mat-tab-label>
-            <mat-icon class="example-tab-icon">folder_shared</mat-icon>
+            <mat-icon class="example-tab-icon">folder_shared</mat-icon>&nbsp;
+            <span>Vaults</span>
         </ng-template>
 
         <div class="page">
@@ -188,71 +191,5 @@
 
             </mat-list-item>
         </mat-list>
-
-
-    </mat-tab>
-
-    <mat-tab>
-        <ng-template mat-tab-label>
-            <mat-icon class="example-tab-icon" matBadge="2" matBadgeOverlap="false">mail</mat-icon>
-        </ng-template>
-
-        <div class="page">
-
-            <h2>Inbox:</h2>
-            <br>
-
-            <!-- <div class="requests-container">
-
-                <mat-card class="request-card">
-                    <mat-card-header>
-                        <div mat-card-avatar class="request-header-image"></div>
-                        <mat-card-title>Haxxors Paradise</mat-card-title>
-                        <mat-card-subtitle>id:PsPsadkjfdsT13Aab</mat-card-subtitle>
-                    </mat-card-header>
-                    <img mat-card-image src="https://material.angular.io/assets/img/examples/shiba2.jpg"
-                        alt="Photo of a Shiba Inu">
-                    <mat-card-content>
-                        <p>IP address: 10.0.0.3</p>
-                        <p>Sent: 2020-05-26 12:00</p>
-                        <p>
-                            Message:<br>
-                            I want to be your friend! PLZ!!!!
-                        </p>
-                    </mat-card-content>
-                    <mat-card-actions>
-                        <button mat-flat-button color="primary">Accept</button>&nbsp;
-                        <button mat-flat-button color="accent">Reject</button>&nbsp;
-                        <button mat-stroked-button>Block</button>
-                    </mat-card-actions>
-                </mat-card>
-
-
-                <mat-card class="request-card">
-                    <mat-card-header>
-                        <div mat-card-avatar class="request-header-image"></div>
-                        <mat-card-title>Shiba Inu</mat-card-title>
-                        <mat-card-subtitle>id:PasdfdsT123311b</mat-card-subtitle>
-                    </mat-card-header>
-                    <mat-card-content>
-                        <p>IP address: 10.0.0.4</p>
-                        <p>Sent: 2020-05-26 12:00</p>
-                        <p>
-                            Message:<br>
-                            Add me if you want, or don't. See if I care. I'm just a dog.
-                        </p>
-                    </mat-card-content>
-                    <mat-card-actions>
-                        <button mat-flat-button color="primary">Accept</button>&nbsp;
-                        <button mat-flat-button color="accent">Reject</button>&nbsp;
-                        <button mat-stroked-button>Block</button>
-                    </mat-card-actions>
-                </mat-card>
-
-
-            </div> -->
-
-        </div>
-
-    </mat-tab>
+    </mat-tab> -->
 </mat-tab-group>

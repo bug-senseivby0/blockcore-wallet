@@ -8,7 +8,7 @@ import { CommunicationService } from 'src/app/services/communication.service';
 import { IconService } from 'src/app/services/icon.service';
 
 @Component({
-  selector: 'app-edit',
+  selector: 'app-account-edit',
   templateUrl: './edit.component.html',
   styleUrls: ['../account.component.css']
 })

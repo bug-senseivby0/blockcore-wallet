@@ -6,7 +6,7 @@ import { UIState } from 'src/app/services/ui-state.service';
 import { OrchestratorService } from 'src/app/services/orchestrator.service';
 
 @Component({
-  selector: 'app-remove',
+  selector: 'app-account-remove',
   templateUrl: './remove.component.html',
   styleUrls: ['../account.component.css']
 })
