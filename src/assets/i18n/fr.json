@@ -1,0 +1,26 @@
+{
+	"en": "English",
+	"no": "Norsk",
+	"fr": "French",
+	"APP": {
+		"ADD_ACCOUNT": "Add Account",
+		"CHOOSE_WALLET": "Choose Wallet",
+		"CREATE_NEW_WALLET": "Create new wallet",
+		"UNLOCK_WALLET": "Unlock Wallet",
+		"LOCK_WALLET": "Lock Wallet",
+		"VIEW_WALLET": "View Wallet",
+		"EDIT_WALLET": "Edit Wallet",
+		"REMOVE_WALLET": "Remove Wallet",
+		"SETTINGS": "Settings",
+		"EDIT_ACCOUNT": "Edit account"
+	},
+	"DASHBOARD": {
+		"ACCOUNTS": "Accounts",
+		"ACTIONS": "Actions",
+		"VAULTS": "Vaults",
+		"COLLECTIBLES": "Collectibles"
+	},
+	"SETTINGS": {
+		"SAVE": "Save"
+	}
+}
