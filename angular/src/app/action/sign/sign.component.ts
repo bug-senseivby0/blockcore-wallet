@@ -40,6 +40,27 @@ export class ActionSignComponent {
     window.close();
   }
 
+  authorize(permission: string) {
+    // this.manager.sign(this.content, this.uiState.action?.tabId);
+
+    // Reset params so the action can be re-triggered.
+    this.uiState.params = null;
+
+    // TODO: Move this to a communication service.
+    // Inform the provider script that user has signed the data.
+    browser.runtime.sendMessage({
+      prompt: true,
+      target: 'provider',
+      src: 'tabs',
+      ext: 'blockcore',
+      args: ['cipher'],
+      id: this.uiState.action.id,
+      type: this.uiState.action.action
+    });
+
+    window.close();
+  }
+
   exit() {
     this.action.clearAction();
     this.uiState.params = null;
