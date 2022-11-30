@@ -39,8 +39,10 @@ export class DidRequestHandler implements ActionHandler {
       };
 
       const tools = new BlockcoreIdentityTools();
+      const publicKey = node.publicKey;
       const privateKey = node.privateKey;
-      const verificationMethod = tools.getVerificationMethod(privateKey, 0, network.symbol);
+
+      const verificationMethod = tools.getVerificationMethod(publicKey, 0, network.symbol);
       const identity = new BlockcoreIdentity(verificationMethod);
 
       // "jws" or "jwt"?
